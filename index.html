@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Елон Макс</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #f5f5f5, #e8e8e8);
+    display: flex;
+    justify-content: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.container {
+    width: 350px;
+    text-align: center;
+    margin-top: 70px;
+}
+
+.avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    animation: popIn 0.8s ease forwards;
+}
+
+h1 {
+    margin: 20px 0 35px;
+    font-size: 28px;
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+    animation-delay: 0.3s;
+}
+
+.link {
+    display: block;
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 35px;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.link:nth-child(4) { animation-delay: 0.4s; }
+.link:nth-child(5) { animation-delay: 0.5s; }
+.link:nth-child(6) { animation-delay: 0.6s; }
+.link:nth-child(7) { animation-delay: 0.7s; }
+
+.link:hover {
+    transform: scale(1.05);
+}
+
+.link:active {
+    transform: scale(0.97);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes popIn {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="avatar.jpg" class="avatar">
+
+<h1>Елон Макс</h1>
+
+<a class="link" href="https://t.me/elon0max0" target="_blank">мои телеграм</a>
+
+<a class="link" href="https://t.me/elon0max3" target="_blank">мои тгк</a>
+
+<a class="link" href="https://t.me/elon0max00" target="_blank">Мои 2 телеграм акк</a>
+
+<a class="link" href="https://t.me/elon0max4" target="_blank">мои переходник</a>
+
+</div>
+
+</body>
+</html>
